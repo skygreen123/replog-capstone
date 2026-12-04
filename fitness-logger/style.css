@@ -1,0 +1,32 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+body { background: #0f172a; color: #f8fafc; line-height: 1.5; }
+.hidden { display: none !important; }
+.container { max-width: 900px; margin: 0 auto; padding: 1.5rem; }
+
+.auth-box { max-width: 400px; margin-top: 12vh; background: #1e293b; padding: 2rem; border-radius: 12px; text-align: center; }
+.subtitle { color: #94a3b8; margin-bottom: 1.5rem; font-size: 0.9rem; }
+
+.navbar { display: flex; justify-content: space-between; align-items: center; background: #1e293b; padding: 1rem 1.5rem; border-bottom: 1px solid #334155; }
+.brand { font-weight: 800; font-size: 1.25rem; color: #38bdf8; }
+.nav-links { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+
+button { cursor: pointer; border: none; padding: 0.55rem 1rem; border-radius: 6px; font-weight: 600; }
+.nav-btn { background: transparent; color: #cbd5e1; }
+.nav-btn.active { background: #38bdf8; color: #0f172a; }
+.btn-primary { background: #38bdf8; color: #0f172a; width: 100%; }
+.btn-danger { background: #ef4444; color: white; }
+
+input, select { width: 100%; padding: 0.65rem; margin-bottom: 0.75rem; border-radius: 6px; border: 1px solid #334155; background: #0f172a; color: #f8fafc; }
+.form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.75rem; margin: 1rem 0 2rem; }
+.form-grid input, .form-grid select { margin-bottom: 0; }
+
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+.card { background: #1e293b; padding: 1.25rem; border-radius: 10px; border: 1px solid #334155; }
+.stat-num { font-size: 1.75rem; font-weight: 800; color: #38bdf8; margin-top: 0.25rem; }
+
+.list-stack { display: flex; flex-direction: column; gap: 0.75rem; margin-top: 0.75rem; }
+.workout-item { display: flex; justify-content: space-between; align-items: center; background: #1e293b; padding: 1rem; border-radius: 8px; border-left: 4px solid #38bdf8; }
+.meta { color: #94a3b8; font-size: 0.85rem; }
+.filter-bar { display: flex; gap: 0.5rem; margin: 1rem 0; flex-wrap: wrap; }
+.filter-btn { background: #1e293b; color: #cbd5e1; }
+.filter-btn.active { background: #38bdf8; color: #0f172a; }
